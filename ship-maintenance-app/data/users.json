@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "username": "john_doe",
+    "email": "john.doe@shipmaintenance.com",
+    "firstName": "John",
+    "lastName": "Doe",
+    "role": "technician",
+    "department": "Engineering",
+    "createdAt": "2024-01-15T08:30:00Z"
+  },
+  {
+    "id": 2,
+    "username": "sarah_smith",
+    "email": "sarah.smith@shipmaintenance.com",
+    "firstName": "Sarah",
+    "lastName": "Smith",
+    "role": "supervisor",
+    "department": "Operations",
+    "createdAt": "2024-01-20T09:15:00Z"
+  },
+  {
+    "id": 3,
+    "username": "mike_johnson",
+    "email": "mike.johnson@shipmaintenance.com",
+    "firstName": "Mike",
+    "lastName": "Johnson",
+    "role": "technician",
+    "department": "Maintenance",
+    "createdAt": "2024-02-01T10:00:00Z"
+  },
+  {
+    "id": 4,
+    "username": "emily_davis",
+    "email": "emily.davis@shipmaintenance.com",
+    "firstName": "Emily",
+    "lastName": "Davis",
+    "role": "manager",
+    "department": "Operations",
+    "createdAt": "2024-02-10T11:30:00Z"
+  },
+  {
+    "id": 5,
+    "username": "robert_wilson",
+    "email": "robert.wilson@shipmaintenance.com",
+    "firstName": "Robert",
+    "lastName": "Wilson",
+    "role": "technician",
+    "department": "Engineering",
+    "createdAt": "2024-02-15T14:20:00Z"
+  }
+]

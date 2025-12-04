@@ -1,0 +1,40 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+.table thead {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #e9f2ff;
+    transition: 0.2s ease-in-out;
+}
+
+.card {
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.table th,
+.table td {
+    vertical-align: middle;
+}
+
+.btn-action {
+    margin-right: 5px;
+}
+.modal-backdrop {
+  transition: opacity 0.3s ease-in-out !important;
+}
+.modal-backdrop.show {
+  opacity: 0.7 !important; /* when visible */
+}
+.modal-backdrop.fade {
+  opacity: 0;   /* when hiding */
+}

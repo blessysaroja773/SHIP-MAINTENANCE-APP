@@ -1,0 +1,43 @@
+body {
+    background: linear-gradient(135deg, #007bff, #6610f2);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-form {
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: 0.3s ease;
+}
+
+.login-form:hover {
+    transform: translateY(-3px);
+}
+
+.login-form img {
+    width: 120px;
+    height: auto;
+}
+
+.form-control:focus {
+    border-color: #6610f2;
+    box-shadow: 0 0 5px rgba(102, 16, 242, 0.3);
+}
+
+.btn-primary {
+    background: linear-gradient(90deg, #007bff, #6610f2);
+    border: none;
+    font-weight: 500;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(90deg, #6610f2, #007bff);
+}
+
+.small-text {
+    font-size: 0.9rem;
+    color: #555;
+}
